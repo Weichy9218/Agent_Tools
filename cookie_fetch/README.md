@@ -60,8 +60,8 @@ python mcp_server.py
 {
   "mcpServers": {
     "cookie-fetch": {
-      "command": "python",
-      "args": ["/Users/weichy/code/Agent_Tools/cookie_fetch/mcp_server.py"]
+      "command": "uv",
+      "args": ["run", "--directory", "/path/to/cookie_fetch", "mcp_server.py"]
     }
   }
 }
