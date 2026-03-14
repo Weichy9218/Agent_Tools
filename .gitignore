@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Cookie output files (NEVER commit - contains private session data)
+*_cookies.json
+*_cookie_header.txt
+*_cookies.txt
+
+# Cookie output directories (named after domain prefixes, e.g. newrank/, bilibili/)
+# These are generated at runtime by cookie_fetch.py / mcp_server.py
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
